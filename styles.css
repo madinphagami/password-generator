@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    background: #1C1C1C;
+    color: white;
+}
+
+#main-container {
+    background: #1F2937;
+    margin: 20px auto;
+    padding: 40px 30px;
+    width: 400px;
+    height: 300px;
+}
+
+span {
+    color: #10B981;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+#password-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: #55F991;
+}
+
+.passwords {
+    background: #273549;
+    padding: 5px 20px;
+    border-radius: 5px;
+    width: 150px;
+    height: 20px;
+}
+
+button {
+    background: #10B981;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+}
